@@ -1350,9 +1350,18 @@
         {
           "home": "Gian Barker",
           "away": "Ludo Goodliffe",
-          "home_score": 0,
+          "home_score": 2,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Leif Davis",
+              "goals": 1
+            },
+            {
+              "name": "Emersonn",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         }
       ]
@@ -2736,5 +2745,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T17:46:14.441426+00:00"
+  "updated_at": "2026-11-28T23:32:10.183984+00:00"
 }
