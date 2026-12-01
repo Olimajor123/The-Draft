@@ -1412,53 +1412,53 @@
       ]
     },
     "13": {
-      "status": "scheduled",
+      "status": "live",
       "matches": [
         {
           "home": "Rob Mackie",
           "away": "Luke Whitehorn",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Cas Goodliffe",
           "away": "Ludo Goodliffe",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Toby Ostrich",
           "away": "Chris Hodder",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Reuben McCardle",
           "away": "Oli Major",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Jack Rowland/Joe Stevenson",
           "away": "Randomiser",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Gian Barker",
           "away": "Scott Johnson",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         }
@@ -2790,5 +2790,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T04:07:05.577922+00:00"
+  "updated_at": "2026-12-01T22:42:46.357653+00:00"
 }
