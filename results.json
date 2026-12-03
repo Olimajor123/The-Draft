@@ -1417,18 +1417,33 @@
         {
           "home": "Rob Mackie",
           "away": "Luke Whitehorn",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Erling Haaland",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Cas Goodliffe",
           "away": "Ludo Goodliffe",
-          "home_score": 0,
-          "away_score": 0,
-          "home_scorers": [],
-          "away_scorers": []
+          "home_score": 1,
+          "away_score": 1,
+          "home_scorers": [
+            {
+              "name": "Oli McBurnie",
+              "goals": 1
+            }
+          ],
+          "away_scorers": [
+            {
+              "name": "Dango Ouattara",
+              "goals": 1
+            }
+          ]
         },
         {
           "home": "Toby Ostrich",
@@ -1441,25 +1456,53 @@
         {
           "home": "Reuben McCardle",
           "away": "Oli Major",
-          "home_score": 0,
-          "away_score": 0,
-          "home_scorers": [],
-          "away_scorers": []
+          "home_score": 2,
+          "away_score": 2,
+          "home_scorers": [
+            {
+              "name": "Florian Wirtz",
+              "goals": 1
+            },
+            {
+              "name": "Jean-Philippe Mateta",
+              "goals": 1
+            }
+          ],
+          "away_scorers": [
+            {
+              "name": "Eberechi Eze",
+              "goals": 1
+            },
+            {
+              "name": "Willian Estevao",
+              "goals": 1
+            }
+          ]
         },
         {
           "home": "Jack Rowland/Joe Stevenson",
           "away": "Randomiser",
-          "home_score": 0,
+          "home_score": 2,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Harvey Barnes",
+              "goals": 2
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Gian Barker",
           "away": "Scott Johnson",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Enzo Fernandez",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         }
       ]
@@ -2790,5 +2833,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T22:42:46.357653+00:00"
+  "updated_at": "2026-12-03T19:26:08.316770+00:00"
 }
