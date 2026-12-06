@@ -1513,9 +1513,14 @@
         {
           "home": "Rob Mackie",
           "away": "Toby Ostrich",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 2,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Erling Haaland",
+              "goals": 1
+            }
+          ],
           "away_scorers": [
             {
               "name": "Matheus Cunha",
@@ -1558,9 +1563,13 @@
           "home": "Jack Rowland/Joe Stevenson",
           "away": "Oli Major",
           "home_score": 0,
-          "away_score": 1,
+          "away_score": 2,
           "home_scorers": [],
           "away_scorers": [
+            {
+              "name": "Igor Thiago",
+              "goals": 1
+            },
             {
               "name": "Willian Estevao",
               "goals": 1
@@ -2858,5 +2867,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T18:42:54.833422+00:00"
+  "updated_at": "2026-12-06T00:37:24.316823+00:00"
 }
