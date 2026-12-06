@@ -1563,9 +1563,13 @@
           "home": "Jack Rowland/Joe Stevenson",
           "away": "Oli Major",
           "home_score": 0,
-          "away_score": 2,
+          "away_score": 3,
           "home_scorers": [],
           "away_scorers": [
+            {
+              "name": "Mohammed Kudus",
+              "goals": 1
+            },
             {
               "name": "Igor Thiago",
               "goals": 1
@@ -1579,18 +1583,28 @@
         {
           "home": "Gian Barker",
           "away": "Randomiser",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Kiernan Dewsbury-Hall",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Scott Johnson",
           "away": "Ludo Goodliffe",
           "home_score": 0,
-          "away_score": 0,
+          "away_score": 1,
           "home_scorers": [],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "Thierno Barry",
+              "goals": 1
+            }
+          ]
         }
       ]
     },
@@ -2867,5 +2881,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T00:37:24.316823+00:00"
+  "updated_at": "2026-12-06T17:24:34.821977+00:00"
 }
