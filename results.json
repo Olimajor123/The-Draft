@@ -1562,9 +1562,14 @@
         {
           "home": "Jack Rowland/Joe Stevenson",
           "away": "Oli Major",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 3,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Gabriel",
+              "goals": 1
+            }
+          ],
           "away_scorers": [
             {
               "name": "Mohammed Kudus",
@@ -2881,5 +2886,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T17:24:34.821977+00:00"
+  "updated_at": "2026-12-06T23:34:58.910059+00:00"
 }
