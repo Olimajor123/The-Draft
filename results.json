@@ -1620,7 +1620,7 @@
           "home": "Rob Mackie",
           "away": "Reuben McCardle",
           "home_score": 2,
-          "away_score": 0,
+          "away_score": 2,
           "home_scorers": [
             {
               "name": "Jaidon Anthony",
@@ -1631,22 +1631,36 @@
               "goals": 1
             }
           ],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "Jean-Philippe Mateta",
+              "goals": 2
+            }
+          ]
         },
         {
           "home": "Cas Goodliffe",
           "away": "Toby Ostrich",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Bruno Guimaraes",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Luke Whitehorn",
           "away": "Ludo Goodliffe",
-          "home_score": 1,
+          "home_score": 3,
           "away_score": 3,
           "home_scorers": [
+            {
+              "name": "Martin Odegaard",
+              "goals": 2
+            },
             {
               "name": "Cole Palmer",
               "goals": 1
@@ -1671,9 +1685,18 @@
           "home": "Jack Rowland/Joe Stevenson",
           "away": "Chris Hodder",
           "home_score": 0,
-          "away_score": 0,
+          "away_score": 2,
           "home_scorers": [],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "Kai Havertz",
+              "goals": 1
+            },
+            {
+              "name": "Pascal Gross",
+              "goals": 1
+            }
+          ]
         },
         {
           "home": "Gian Barker",
@@ -1686,9 +1709,14 @@
         {
           "home": "Scott Johnson",
           "away": "Randomiser",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Bryan Mbeumo",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         }
       ]
@@ -2913,5 +2941,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T20:12:01.290983+00:00"
+  "updated_at": "2026-12-14T00:12:28.383050+00:00"
 }
