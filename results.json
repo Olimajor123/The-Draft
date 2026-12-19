@@ -1726,55 +1726,60 @@
       ]
     },
     "16": {
-      "status": "scheduled",
+      "status": "live",
       "matches": [
         {
           "home": "Rob Mackie",
           "away": "Jack Rowland/Joe Stevenson",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Cas Goodliffe",
           "away": "Reuben McCardle",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Luke Whitehorn",
           "away": "Toby Ostrich",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Gian Barker",
           "away": "Chris Hodder",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Scott Johnson",
           "away": "Oli Major",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Randomiser",
           "away": "Ludo Goodliffe",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 1,
           "home_scorers": [],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "Dango Ouattara",
+              "goals": 1
+            }
+          ]
         }
       ]
     },
@@ -2945,5 +2950,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T05:15:30.217283+00:00"
+  "updated_at": "2026-12-19T12:40:40.749923+00:00"
 }
