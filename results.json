@@ -1771,16 +1771,26 @@
           "home": "Gian Barker",
           "away": "Chris Hodder",
           "home_score": 0,
-          "away_score": 0,
+          "away_score": 1,
           "home_scorers": [],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "James Maddison",
+              "goals": 1
+            }
+          ]
         },
         {
           "home": "Scott Johnson",
           "away": "Oli Major",
-          "home_score": 0,
+          "home_score": 2,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Cody Gakpo",
+              "goals": 2
+            }
+          ],
           "away_scorers": []
         },
         {
@@ -2965,5 +2975,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T17:19:56.650027+00:00"
+  "updated_at": "2026-12-19T20:27:46.875062+00:00"
 }
