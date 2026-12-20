@@ -1771,11 +1771,23 @@
           "home": "Gian Barker",
           "away": "Chris Hodder",
           "home_score": 0,
-          "away_score": 1,
+          "away_score": 5,
           "home_scorers": [],
           "away_scorers": [
             {
               "name": "James Maddison",
+              "goals": 1
+            },
+            {
+              "name": "Bruno Fernandes",
+              "goals": 2
+            },
+            {
+              "name": "Kai Havertz",
+              "goals": 1
+            },
+            {
+              "name": "Pascal Gross",
               "goals": 1
             }
           ]
@@ -1784,14 +1796,19 @@
           "home": "Scott Johnson",
           "away": "Oli Major",
           "home_score": 2,
-          "away_score": 0,
+          "away_score": 1,
           "home_scorers": [
             {
               "name": "Cody Gakpo",
               "goals": 2
             }
           ],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "Christos Tzolis",
+              "goals": 1
+            }
+          ]
         },
         {
           "home": "Randomiser",
@@ -2975,5 +2992,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:27:46.875062+00:00"
+  "updated_at": "2026-12-20T19:11:46.078482+00:00"
 }
