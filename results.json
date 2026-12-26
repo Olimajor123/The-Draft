@@ -1847,9 +1847,14 @@
         {
           "home": "Luke Whitehorn",
           "away": "Reuben McCardle",
-          "home_score": 0,
+          "home_score": 2,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Jack Hinshelwood",
+              "goals": 2
+            }
+          ],
           "away_scorers": []
         },
         {
@@ -1864,9 +1869,14 @@
           "home": "Scott Johnson",
           "away": "Chris Hodder",
           "home_score": 0,
-          "away_score": 0,
+          "away_score": 1,
           "home_scorers": [],
-          "away_scorers": []
+          "away_scorers": [
+            {
+              "name": "James Maddison",
+              "goals": 1
+            }
+          ]
         },
         {
           "home": "Randomiser",
@@ -2992,5 +3002,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T13:48:48.669162+00:00"
+  "updated_at": "2026-12-26T18:43:21.369825+00:00"
 }
