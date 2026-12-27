@@ -1870,9 +1870,14 @@
         {
           "home": "Toby Ostrich",
           "away": "Ludo Goodliffe",
-          "home_score": 0,
+          "home_score": 3,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Joao Pedro",
+              "goals": 3
+            }
+          ],
           "away_scorers": []
         },
         {
@@ -3012,5 +3017,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T22:29:07.198739+00:00"
+  "updated_at": "2026-12-27T15:41:42.260298+00:00"
 }
