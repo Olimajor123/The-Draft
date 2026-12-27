@@ -1888,11 +1888,15 @@
           "home": "Scott Johnson",
           "away": "Chris Hodder",
           "home_score": 0,
-          "away_score": 1,
+          "away_score": 2,
           "home_scorers": [],
           "away_scorers": [
             {
               "name": "James Maddison",
+              "goals": 1
+            },
+            {
+              "name": "Kai Havertz",
               "goals": 1
             }
           ]
@@ -3021,5 +3025,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T20:09:12.560273+00:00"
+  "updated_at": "2026-12-27T23:58:08.338459+00:00"
 }
