@@ -1832,7 +1832,7 @@
           "home": "Rob Mackie",
           "away": "Gian Barker",
           "home_score": 1,
-          "away_score": 1,
+          "away_score": 2,
           "home_scorers": [
             {
               "name": "Erling Haaland",
@@ -1840,6 +1840,10 @@
             }
           ],
           "away_scorers": [
+            {
+              "name": "Marcus Rashford",
+              "goals": 1
+            },
             {
               "name": "Jeremy Doku",
               "goals": 1
@@ -3017,5 +3021,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T15:41:42.260298+00:00"
+  "updated_at": "2026-12-27T20:09:12.560273+00:00"
 }
