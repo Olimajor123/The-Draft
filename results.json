@@ -1912,53 +1912,63 @@
       ]
     },
     "18": {
-      "status": "scheduled",
+      "status": "live",
       "matches": [
         {
           "home": "Rob Mackie",
           "away": "Scott Johnson",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Cas Goodliffe",
           "away": "Gian Barker",
-          "home_score": null,
-          "away_score": null,
-          "home_scorers": [],
+          "home_score": 1,
+          "away_score": 0,
+          "home_scorers": [
+            {
+              "name": "Dominic Calvert-Lewin",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Luke Whitehorn",
           "away": "Jack Rowland/Joe Stevenson",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Toby Ostrich",
           "away": "Reuben McCardle",
-          "home_score": null,
-          "away_score": null,
-          "home_scorers": [],
+          "home_score": 2,
+          "away_score": 0,
+          "home_scorers": [
+            {
+              "name": "Anton Stach",
+              "goals": 2
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Randomiser",
           "away": "Chris Hodder",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         },
         {
           "home": "Oli Major",
           "away": "Ludo Goodliffe",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 0,
+          "away_score": 0,
           "home_scorers": [],
           "away_scorers": []
         }
@@ -3025,5 +3035,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T16:21:56.095964+00:00"
+  "updated_at": "2026-12-29T22:26:46.374968+00:00"
 }
