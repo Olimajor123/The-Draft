@@ -1,5 +1,5 @@
 {
-  "last_gameweek_processed": 17,
+  "last_gameweek_processed": 18,
   "gameweeks": {
     "1": {
       "status": "final",
@@ -1912,7 +1912,7 @@
       ]
     },
     "18": {
-      "status": "live",
+      "status": "final",
       "matches": [
         {
           "home": "Rob Mackie",
@@ -3090,5 +3090,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T23:40:06.886893+00:00"
+  "updated_at": "2026-12-31T19:54:37.113614+00:00"
 }
