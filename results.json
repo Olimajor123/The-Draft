@@ -2035,38 +2035,62 @@
         {
           "home": "Rob Mackie",
           "away": "Randomiser",
-          "home_score": 0,
-          "away_score": 0,
-          "home_scorers": [],
-          "away_scorers": []
-        },
-        {
-          "home": "Cas Goodliffe",
-          "away": "Scott Johnson",
           "home_score": 1,
           "away_score": 0,
           "home_scorers": [
             {
-              "name": "Dominic Calvert-Lewin",
+              "name": "Jaidon Anthony",
               "goals": 1
             }
           ],
           "away_scorers": []
         },
         {
+          "home": "Cas Goodliffe",
+          "away": "Scott Johnson",
+          "home_score": 1,
+          "away_score": 1,
+          "home_scorers": [
+            {
+              "name": "Dominic Calvert-Lewin",
+              "goals": 1
+            }
+          ],
+          "away_scorers": [
+            {
+              "name": "Bryan Mbeumo",
+              "goals": 1
+            }
+          ]
+        },
+        {
           "home": "Luke Whitehorn",
           "away": "Gian Barker",
-          "home_score": 0,
+          "home_score": 3,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Martin Odegaard",
+              "goals": 2
+            },
+            {
+              "name": "Jack Hinshelwood",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         },
         {
           "home": "Toby Ostrich",
           "away": "Jack Rowland/Joe Stevenson",
-          "home_score": 0,
+          "home_score": 1,
           "away_score": 0,
-          "home_scorers": [],
+          "home_scorers": [
+            {
+              "name": "Maxim De Cuyper",
+              "goals": 1
+            }
+          ],
           "away_scorers": []
         },
         {
@@ -2085,10 +2109,25 @@
         {
           "home": "Oli Major",
           "away": "Chris Hodder",
-          "home_score": 0,
-          "away_score": 0,
-          "home_scorers": [],
-          "away_scorers": []
+          "home_score": 2,
+          "away_score": 2,
+          "home_scorers": [
+            {
+              "name": "Igor Thiago",
+              "goals": 2
+            }
+          ],
+          "away_scorers": [
+            {
+              "name": "Pascal Struijk",
+              "goals": 1,
+              "own_goal": true
+            },
+            {
+              "name": "Pascal Gross",
+              "goals": 1
+            }
+          ]
         }
       ]
     },
@@ -3100,5 +3139,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T22:48:15.204023+00:00"
+  "updated_at": "2027-01-02T17:07:58.214668+00:00"
 }
